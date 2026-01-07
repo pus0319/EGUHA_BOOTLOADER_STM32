@@ -1,0 +1,2 @@
+egtn_bootloader_main.c:10:6:EGTN_BOOTLOADER_jumptoapplication	8	static,ignoring_inline_asm
+egtn_bootloader_main.c:43:6:EGTN_BOOTLOADER_process	280	static

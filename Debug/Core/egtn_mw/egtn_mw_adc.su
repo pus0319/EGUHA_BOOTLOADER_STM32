@@ -1,0 +1,2 @@
+egtn_mw_adc.c:12:6:EGTN_MW_ADC_init	8	static
+egtn_mw_adc.c:17:10:EGTN_MW_ADC_get_value	16	static

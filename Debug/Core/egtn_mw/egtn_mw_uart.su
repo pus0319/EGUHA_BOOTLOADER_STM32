@@ -1,0 +1,3 @@
+egtn_mw_uart.c:12:6:EGTN_MW_UART_init	8	static
+egtn_mw_uart.c:16:6:EGTN_MW_UART_tx03	8	static
+egtn_mw_uart.c:21:6:HAL_UART_RxCpltCallback	8	static

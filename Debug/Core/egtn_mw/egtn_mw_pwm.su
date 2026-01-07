@@ -1,0 +1,2 @@
+egtn_mw_pwm.c:10:6:EGTN_MW_PWM_init	8	static
+egtn_mw_pwm.c:21:9:EGTN_MW_PWM_set_duty	80	static
